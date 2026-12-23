@@ -131,12 +131,10 @@ img { max-width: 100%; display: block; }
 
 .service-card--large {
   grid-column: span 2;
+  align-self: center;
   min-height: 400px;
   background: var(--bg-2);
   border: 2px dashed var(--accent-2);
-  justify-content: center;
-  align-items: center;
-  text-align: center;
 }
 
 /* Shop */
