@@ -129,6 +129,16 @@ img { max-width: 100%; display: block; }
 .service-card p { color: var(--muted); margin:0; font-size:14px; }
 .service-card .tags { font-size:11px; letter-spacing:0.15em; color: var(--accent-2); margin-top:auto; padding-top:16px; border-top:1px solid var(--border); }
 
+.service-card--large {
+  grid-column: 1 / -1;
+  min-height: 260px;
+  background: var(--bg-2);
+  border: 2px dashed var(--accent-2);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
 /* Shop */
 .products { display:grid; grid-template-columns: repeat(4,1fr); gap:24px; }
 .product { background: var(--bg-2); border:1px solid var(--border); border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
