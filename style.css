@@ -131,6 +131,8 @@ img { max-width: 100%; display: block; }
 
 .service-card--large {
   grid-column: 1 / -1;
+  width: 100%;
+  max-width: none;
   min-height: 260px;
   background: var(--bg-2);
   border: 2px dashed var(--accent-2);
