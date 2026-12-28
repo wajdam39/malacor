@@ -129,9 +129,13 @@ img { max-width: 100%; display: block; }
 .service-card p { color: var(--muted); margin:0; font-size:14px; }
 .service-card .tags { font-size:11px; letter-spacing:0.15em; color: var(--accent-2); margin-top:auto; padding-top:16px; border-top:1px solid var(--border); }
 
-.service-card--large {
+.services-center {
   grid-column: 1 / -1;
-  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.service-card--large {
   max-width: 900px;
   min-height: 500px;
 }
