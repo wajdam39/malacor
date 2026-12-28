@@ -148,6 +148,10 @@ img { max-width: 100%; display: block; }
   border-radius: 6px;
 }
 
+#uslugi {
+  padding-top: 0;
+}
+
 /* Shop */
 .products { display:grid; grid-template-columns: repeat(4,1fr); gap:24px; }
 .product { background: var(--bg-2); border:1px solid var(--border); border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
