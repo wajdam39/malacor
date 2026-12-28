@@ -135,6 +135,24 @@ img { max-width: 100%; display: block; }
   flex-direction: column;
   gap: 16px;
 }
+.service-card .tags {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--accent-2);
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.service-card h3 { font-size: 20px; margin: 0; }
+.service-card p { color: var(--muted); margin: 0; font-size: 14px; }
+.service-card .tags {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--accent-2);
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
 .service-card--large {
   width: 100%;
   max-width: 100%;
